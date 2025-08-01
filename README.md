@@ -17,7 +17,12 @@ I enjoy solving logical and computational problems, exploring data for insights,
 
 ### 📫 Let's Connect
 - [GitHub](https://github.com/parisa-raoufi)  
-- [LinkedIn](https://www.linkedin.com/in/parisa-raoufi)  
+- [LinkedIn](https://www.linkedin.com/in/parisa-raoufi)
+
+  
+### 📚 Knowledge Repository  
+👉 [Google Doc - Learning Notes]([https://docs.google.com/your-doc-link](https://docs.google.com/document/d/1eS3SCaN6GE83lT1EuL7PrWs10al410bxTW8jy2qkmHw/edit?tab=t.0))
+
 
 ---
 
